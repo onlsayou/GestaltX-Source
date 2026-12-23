@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/onlsayou/GestaltX-Source/main/apps.json
 
 ## 当前收录
 
-- GestaltX v1.1.1 (Build 11140102)，bundle ID `com.huami.gestultx`
+- GestaltX v1.2.4 (Build 12230121)，bundle ID `com.huami.gestultx`
 
 ## 注意
 
